@@ -37,12 +37,12 @@ if [ -n "$X" ]; then
   sleep 1.5
   shot 02-menu-from-icon
   # 列表第一行程序是 Spotlight（这台机器上只有它）：点它的开关 → 设置里记下藏起 com.apple.Spotlight
-  #   （位置是照 1024x768 屏幕上的截图量的：开关中心 815,98，名字 597,98）
-  $B/Mouse click 815 98
+  #   （位置是照 1024x768 屏幕上的截图量的：开关中心 819,98，名字 597,98）
+  $B/Mouse click 819 98
   sleep 1
   shot 03-after-toggle-off
   say "hidden after toggle: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want com.apple.Spotlight in it)"
-  $B/Mouse click 815 98   # 再点一次 → 恢复显示
+  $B/Mouse click 819 98   # 再点一次 → 恢复显示
   sleep 1
   say "hidden after toggle back: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want empty)"
   $B/Mouse key 53 0 0   # Esc 收起列表
