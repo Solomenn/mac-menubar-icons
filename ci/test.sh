@@ -10,6 +10,8 @@ APP=/Applications/MenuBarIcons.app
 shot() { screencapture -x "$S/$1.png"; }
 say() { echo "$*" | tee -a $S/result.txt; }
 
+open build/DummyStatus.app   # 一个只有菜单栏图标的测试程序，列表里排在 Spotlight 前面（第一行）
+sleep 2
 open $APP
 sleep 6
 shot 01-start
@@ -36,25 +38,27 @@ if [ -n "$X" ]; then
   $B/Mouse click $X $Y
   sleep 1.5
   shot 02-menu-from-icon
-  # 列表第一行程序是 Spotlight（这台机器上只有它）：点它的开关 → 设置里记下藏起 com.apple.Spotlight
+  # 列表第一行程序是 DummyStatus：点它的开关 → 设置里记下藏起 com.solomenn.dummystatus
   #   （位置是照 1024x768 屏幕上的截图量的：开关中心 819,98，名字 597,98）
   $B/Mouse click 819 98
   sleep 1
   shot 03-after-toggle-off
-  say "hidden after toggle: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want com.apple.Spotlight in it)"
+  say "hidden after toggle: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want com.solomenn.dummystatus in it)"
   $B/Mouse click 819 98   # 再点一次 → 恢复显示
   sleep 1
   say "hidden after toggle back: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want empty)"
   $B/Mouse key 53 0 0   # Esc 收起列表
   sleep 1
-  # 点名字 → 按下 Spotlight 的菜单栏图标 → 搜索框弹出来
+  # 点名字 → 按下 DummyStatus 的菜单栏图标 → 它的菜单（Alpha、Beta）弹出来 → Esc 收起 → 运行记录里有"菜单关掉了"
   $B/Mouse click $X $Y
   sleep 1.5
   $B/Mouse click 597 98
   sleep 2
   shot 04-after-click-name
   $B/Mouse key 53 0 0
-  sleep 1
+  sleep 1.5
+  shot 04b-after-esc
+  grep -q "收起 com.solomenn.dummystatus（菜单关掉了）" ~/Library/Logs/MenuBarIcons.log && say "menu closed detected: yes (want yes)" || say "menu closed detected: no (want yes)"
 fi
 
 $B/Mouse move 600 400

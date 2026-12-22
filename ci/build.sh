@@ -17,3 +17,20 @@ cp Info.plist "$APP/Contents/Info.plist"
 codesign --force --deep -s - --identifier com.solomenn.menubaricons "$APP"
 
 swiftc -O -parse-as-library ci/Mouse.swift -o build/Mouse
+
+# 测试用：把 DummyStatus 包成一个正经的 .app（列表只列有 bundle id 的程序）
+swiftc -O -parse-as-library ci/DummyStatus.swift -o build/DummyStatus
+mkdir -p build/DummyStatus.app/Contents/MacOS
+cp build/DummyStatus build/DummyStatus.app/Contents/MacOS/DummyStatus
+cat > build/DummyStatus.app/Contents/Info.plist <<'PLIST'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>DummyStatus</string>
+<key>CFBundleIdentifier</key><string>com.solomenn.dummystatus</string>
+<key>CFBundleName</key><string>DummyStatus</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSUIElement</key><true/>
+</dict></plist>
+PLIST
+codesign --force -s - build/DummyStatus.app

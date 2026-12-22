@@ -368,6 +368,7 @@ final class Opener {
         if let m = mouseMonitor { NSEvent.removeMonitor(m); mouseMonitor = nil }
         guard let bundle = current else { return }
         current = nil
+        Log.add("收起 \(bundle)（\(why)）")
         Engine.shared.temporarilyShown.remove(bundle)
         Engine.shared.focusOnly = nil
         Engine.shared.apply("收起 \(bundle)（\(why)）")
