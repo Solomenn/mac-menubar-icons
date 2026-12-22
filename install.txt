@@ -1,0 +1,10 @@
+第一次运行：生成签名证书
+/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/tmp.Kn52uhRwpP/unzipped/MenuBarIcons.app: replacing existing signature
+签名要求：designated => identifier "com.solomenn.menubaricons" and certificate leaf = H"8b56a083fb5c951cf825c8334088ed680ea3dc69"
+装好了：/Users/runner/work/mac-menubar-icons/mac-menubar-icons/inst1/MenuBarIcons.app
+/var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/tmp.go2nNWPqZm/unzipped/MenuBarIcons.app: replacing existing signature
+签名要求：designated => identifier "com.solomenn.menubaricons" and certificate leaf = H"8b56a083fb5c951cf825c8334088ed680ea3dc69"
+装好了：/Applications/MenuBarIcons.app
+verify ok
+same requirement: yes (want yes)
+by certificate: yes (want yes)

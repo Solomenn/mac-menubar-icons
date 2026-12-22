@@ -1,0 +1,24 @@
+MenuBarIcons 1.0
+macOS 26.7.3
+辅助功能：已打开
+名单接口：找不到
+MenuBarClientCore：找不到“菜单栏名单”接口（需要 macOS 27）
+正在生效的名单：没有（所有图标显示）
+  显示的系统图标：[]
+  显示的程序：[]
+macOS 最近的报错：没有
+设置：藏起来的程序 []，藏起来的系统图标 []
+屏幕：
+  Apple Virtual (0.0, 0.0, 1024.0, 768.0) 刘海右侧区域 无
+菜单栏图标（辅助功能读到的）：
+  com.apple.controlcenter #0 "Clock" (880.0, 4.0, 136.0, 22.0) 看得到
+  com.apple.controlcenter #1 "Control Center" (838.0, 4.0, 26.0, 22.0) 看得到
+  com.apple.controlcenter #2 "" (0.0, 768.0, 0.0, 0.0) 看不到
+  com.apple.controlcenter #3 "" (0.0, 768.0, 0.0, 0.0) 看不到
+  com.apple.controlcenter #4 "" (0.0, 768.0, 0.0, 0.0) 看不到
+  com.apple.Spotlight #0 "Search" (798.0, 3.0, 33.0, 24.0) 看得到
+  com.solomenn.dummystatus #0 "Dummy" (731.0, 3.0, 69.0, 24.0) 看得到
+  com.solomenn.menubaricons #0 "菜单栏图标" (701.0, 3.0, 24.0, 24.0) 看得到
+运行记录：
+
+

@@ -1,0 +1,436 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-22 15:30:34.501 A  MenuBarIcons[1600:213f] (libsystem_info.dylib) Retrieve User by ID
+2026-12-22 15:30:34.502 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0x104f4f100] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-22 15:30:34.502 Df MenuBarIcons[1600:2144] [com.apple.xpc:connection] [0x104f50240] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-22 15:30:34.504 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0x104f52c60] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-22 15:30:34.505 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058000] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-22 15:30:34.505 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058140] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-22 15:30:34.511 Df MenuBarIcons[1600:213f] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-22 15:30:34.512 A  MenuBarIcons[1600:213f] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:34.512 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:34.516 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] invalidated after the last release of the connection object
+2026-12-22 15:30:34.516 Df MenuBarIcons[1600:213f] [com.apple.SkyLight:default] server port 0x00003803, session port 0x00003803
+2026-12-22 15:30:34.520 Df MenuBarIcons[1600:213f] [com.apple.SkyLight:default] New connection 0x3530f main
+2026-12-22 15:30:34.522 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] CHECKIN: pid=1600
+2026-12-22 15:30:34.525 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=1600 asn=0x0-0x25025 foreground=0
+2026-12-22 15:30:34.526 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:34.526 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.526 Df MenuBarIcons[1600:2145] [com.apple.xpc:connection] [0xc310c8000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0xc31058280.peer[127].0xc310c8000
+2026-12-22 15:30:34.527 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-22 15:30:34.527 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] Registered, pid=1600 ASN=0x0,0x25025
+2026-12-22 15:30:34.527 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc310583c0] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-22 15:30:34.528 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.528 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] BringForward: pid=1600 asn=0x0-0x25025 bringForward=0 foreground=0 uiElement=1 launchedByLS=1 modifiersCount=1 allDisabled=0
+2026-12-22 15:30:34.528 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] BringFrontModifier: pid=1600 asn=0x0-0x25025 Modifier 0 hideAfter=0 hideOthers=0 dontMakeFrontmost=0 mouseDown=0/0 seed=0/0
+2026-12-22 15:30:34.529 Df MenuBarIcons[1600:213f] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:2145] [com.apple.xpc:connection] [0xc31058500] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Could not get size of EAN data (IOConnectCallScalarMethod kAppleNVMeEANGetSize returned 0xE00002E2)
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Failed to copy 'aptk' from EAN
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Failed to copy APTicket properties. Falling back to default policy.
+2026-12-22 15:30:34.530 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Creating default MGSysConfigPolicy
+2026-12-22 15:30:34.531 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) CFDictionaryRef copySyscfgDictionary(void) enumeration of <private> failed.
+2026-12-22 15:30:34.531 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Failed to find key <private>
+2026-12-22 15:30:34.532 Df MenuBarIcons[1600:213f] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:34.532 Df MenuBarIcons[1600:213f] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:213f] [com.apple.runningboard:connection] Initializing connection
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:213f] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:2146] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:2146] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc31058640] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-22 15:30:34.535 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.536 A  MenuBarIcons[1600:214c] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:34.537 Df MenuBarIcons[1600:2146] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-22 15:30:34.537 Df MenuBarIcons[1600:2146] [com.apple.runningboard:connection] Identity resolved as app<application.com.solomenn.menubaricons.3095535.3095542(501)>
+2026-12-22 15:30:34.537 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.540 A  MenuBarIcons[1600:214d] (AppIntents) appintents:register process
+2026-12-22 15:30:34.541 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.541 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc310588c0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:34.541 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:34.541 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc31058a00] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:34.541 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc31058a00] Connection returned listener port: 0x6c03
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc310588c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.543 A  MenuBarIcons[1600:214c] (AppIntents) appintents:register process
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc31058c80] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc31058a00] Connection returned listener port: 0x6c03
+2026-12-22 15:30:34.543 E  MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.543 E  MenuBarIcons[1600:214d] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc31058c80] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:2146] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:34.543 E  MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.543 E  MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.543 A  MenuBarIcons[1600:214d] (AppIntents) appintents:register process
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc31058f00] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:34.543 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc31058a00] Connection returned listener port: 0x6c03
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc31058f00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:34.544 E  MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.544 E  MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.544 A  MenuBarIcons[1600:214c] (AppIntents) appintents:register process
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc310592c0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:213f] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:214c] [com.apple.xpc:connection] [0xc31058a00] Connection returned listener port: 0x6c03
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:213f] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:213f] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-22 15:30:34.544 Df MenuBarIcons[1600:213f] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-22 15:30:34.545 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc310592c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:34.545 Df MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:34.545 E  MenuBarIcons[1600:214d] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-22 15:30:34.545 E  MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.545 E  MenuBarIcons[1600:214c] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:34.545 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059400] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.appleevents
+2026-12-22 15:30:34.546 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.546 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] SignalReady: pid=1600 asn=0x0-0x25025
+2026-12-22 15:30:34.546 Df MenuBarIcons[1600:213f] [com.apple.processmanager:front-35286506] SIGNAL: pid=1600 asn=0x0x-0x25025
+2026-12-22 15:30:34.548 A  MenuBarIcons[1600:213f] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-22 15:30:34.548 A  MenuBarIcons[1600:213f] (CoreFoundation) Loading Preferences From System CFPrefsD
+2026-12-22 15:30:34.549 A  MenuBarIcons[1600:213f] (libsystem_info.dylib) Membership API: translate identifier
+2026-12-22 15:30:34.554 Df MenuBarIcons[1600:213f] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-22 15:30:34.554 Df MenuBarIcons[1600:213f] [com.apple.AppKit:StateRestoration] -[NSApplication _reopenWindowsAsNecessaryIncludingRestorableState:withFullFidelity:completionHandler:] shouldRestoreState=1 hasPersistentStateToRestore=0 shouldStillRestoreStateAfterPrompting=0
+2026-12-22 15:30:34.554 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059540] activating connection: mach=true listener=false peer=false name=com.apple.window_proxies
+2026-12-22 15:30:34.554 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059540] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-22 15:30:34.555 Df MenuBarIcons[1600:213f] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-22 15:30:34.559 A  MenuBarIcons[1600:213f] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-22 15:30:34.559 A  MenuBarIcons[1600:213f] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-22 15:30:34.561 Df MenuBarIcons[1600:2145] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-22 15:30:34.568 Df MenuBarIcons[1600:213f] [com.apple.AppKit:Appearance] NSApp cache appearance:
+-NSRequiresAquaSystemAppearance: 0
+-appearance: (null)
+-effectiveAppearance: <NSCompositeAppearance: 0xc30c2c780
+ (
+    "<NSAquaAppearance: 0xc30c2c8c0>",
+    "<NSSystemAppearance: 0xc30c2c500>"
+)>
+2026-12-22 15:30:34.571 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc310597c0] activating connection: mach=true listener=false peer=false name=com.apple.fonts
+2026-12-22 15:30:34.573 Df MenuBarIcons[1600:2144] [com.apple.xpc:connection] [0xc31059900] activating connection: mach=true listener=false peer=false name=com.apple.dock.fullscreen
+2026-12-22 15:30:34.574 Df MenuBarIcons[1600:2144] [com.apple.corespotlight:index] (<private>) deleteSearchableItemsWithDomainIdentifiers, protectionClass:(null), domainIdentifiers number:1
+2026-12-22 15:30:34.575 A  MenuBarIcons[1600:2144] (CoreSpotlight) delete-domains
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:2144] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:2144] (CoreSpotlight) sConnectionName: com.apple.spotlight.IndexAgent
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:2144] (CoreSpotlight) Start service name com.apple.spotlight.IndexAgent
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:2144] [com.apple.xpc:connection] [0xc31059a40] activating connection: mach=true listener=false peer=false name=com.apple.spotlight.IndexAgent
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:213f] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.controlcenter.statusitems
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059cc0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-22 15:30:34.575 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] FBSWorkspace registering source: <private>
+2026-12-22 15:30:34.576 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <private>
+2026-12-22 15:30:34.577 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0xc30c2e440 <private>> attempting immediate handshake from activate
+2026-12-22 15:30:34.577 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0xc30c2e440 <private>> sent handshake
+2026-12-22 15:30:34.577 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneHostSettings__ on FBSSceneSettings
+2026-12-22 15:30:34.578 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemSceneClientSettings__ on FBSSceneClientSettings
+2026-12-22 15:30:34.579 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-22 15:30:34.579 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-22 15:30:34.579 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0xc30c2e800; com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3> from com.apple.controlcenter.statusitems
+2026-12-22 15:30:34.580 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-22 15:30:34.580 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSHostedViewSceneSettings__ on FBSSceneSettings
+2026-12-22 15:30:34.581 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientHostedViewSceneSettings__ on FBSSceneClientSettings
+2026-12-22 15:30:34.581 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSStatusItemAuxiliaryViewSceneSettings__ on FBSSceneSettings
+2026-12-22 15:30:34.581 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension __NSClientStatusItemAuxiliaryViewSceneSettings__ on FBSSceneClientSettings
+2026-12-22 15:30:34.581 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:Common] Requesting scene <FBSScene: 0xc30c2e760; com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView> from com.apple.controlcenter.statusitems
+2026-12-22 15:30:34.582 Df MenuBarIcons[1600:2144] [com.apple.FrontBoard:Common] Request for <FBSScene: 0xc30c2e800; com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3> complete!
+2026-12-22 15:30:34.582 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.582 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Dropping transition context because the scene is reconnecting
+2026-12-22 15:30:34.583 Df MenuBarIcons[1600:2145] [com.apple.FrontBoard:Common] Request for <FBSScene: 0xc30c2e760; com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView> complete!
+2026-12-22 15:30:34.584 Df MenuBarIcons[1600:2144] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0xc30c2e440 <private>> Reconnecting scene com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3
+2026-12-22 15:30:34.584 Df MenuBarIcons[1600:2144] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0xc30c2e440 <private>> Reconnecting scene com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView
+2026-12-22 15:30:34.584 A  MenuBarIcons[1600:2146] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:34.586 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.597 A  MenuBarIcons[1600:213f] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:34.597 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059e00] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:34.599 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31059e00] invalidated after the last release of the connection object
+2026-12-22 15:30:34.600 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.600 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc31058280] Connection returned listener port: 0x5203
+2026-12-22 15:30:34.603 A  MenuBarIcons[1600:2146] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:34.603 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc3105a080] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:34.606 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc3105a080] invalidated after the last release of the connection object
+2026-12-22 15:30:34.608 Df MenuBarIcons[1600:214d] [com.apple.BoardServices:XPCErrors] [C:2] Alloc <private>
+2026-12-22 15:30:34.608 Df MenuBarIcons[1600:214d] [com.apple.xpc:connection] [0xc3105a080] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-22 15:30:34.611 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.623 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.625 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.634 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Received action(s) in scene-update: NSSceneFenceAction
+2026-12-22 15:30:34.639 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3-Aux[1]-NSStatusItemView] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.640 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:34.677 A  MenuBarIcons[1600:214d] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:34.737 A  MenuBarIcons[1600:214d] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:34.737 Df MenuBarIcons[1600:214d] [com.apple.corespotlight:index] *warn* MailCS ======%%% _setMailMessageAttributes skip:1
+2026-12-22 15:30:34.738 A  MenuBarIcons[1600:214d] (CoreSpotlight) index-items
+2026-12-22 15:30:34.738 Df MenuBarIcons[1600:214d] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:34.790 Df MenuBarIcons[1600:2146] (libMobileGestalt.dylib) couldn't load support library
+2026-12-22 15:30:34.790 Df MenuBarIcons[1600:2146] (libMobileGestalt.dylib) called dummy function!
+2026-12-22 15:30:34.791 Df MenuBarIcons[1600:2146] [com.apple.GenerativeModels:availability] isOkayToHaveAsset: False
+2026-12-22 15:30:34.792 E  MenuBarIcons[1600:2146] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-22 15:30:34.792 Df MenuBarIcons[1600:2146] [com.apple.GenerativeModels:availability] isOkayToHaveAsset: False
+2026-12-22 15:30:34.792 Df MenuBarIcons[1600:2146] [com.apple.siri:Utility] -[AFSystemAssistantExperienceStatusManager fetchGenerativeModelsAvailability] #SAEStatus #cacheUpdate Updating cache:
+deviceSupportsSAE: 0 (0)
+       saeEnabled: 0 (0)
+     saeAvailable: 0 (0)
+      swaiEnabled: 0 (0)
+        viEnabled: 0 (0)
+        siriAvailability:
+        <private>
+        ((null))
+2026-12-22 15:30:34.793 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc31059f40] activating connection: mach=true listener=false peer=false name=com.apple.iconservices
+2026-12-22 15:30:34.794 Df MenuBarIcons[1600:2146] [com.apple.xpc:connection] [0xc3105a1c0] activating connection: mach=true listener=false peer=false name=com.apple.iconservices.store
+2026-12-22 15:30:39.566 Df MenuBarIcons[1600:213f] [com.apple.AppKit:AutomaticTermination] void _updateToReflectAutomaticTerminationState(void) Setting _kLSApplicationWouldBeTerminatedByTALKey=1
+2026-12-22 15:30:41.046 A  MenuBarIcons[1702:22a1] (libsystem_info.dylib) Retrieve User by ID
+2026-12-22 15:30:41.047 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x10313da80] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-22 15:30:41.047 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x10313ec60] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-22 15:30:41.049 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x103140480] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-22 15:30:41.050 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058000] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-22 15:30:41.051 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058140] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-22 15:30:41.054 Df MenuBarIcons[1702:22a1] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-22 15:30:41.055 A  MenuBarIcons[1702:22a1] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:41.055 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058280] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:41.057 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058280] invalidated after the last release of the connection object
+2026-12-22 15:30:41.058 Df MenuBarIcons[1702:22a1] [com.apple.SkyLight:default] server port 0x00003907, session port 0x00003907
+2026-12-22 15:30:41.062 Df MenuBarIcons[1702:22a1] [com.apple.SkyLight:default] New connection 0x54903 main
+2026-12-22 15:30:41.065 Df MenuBarIcons[1702:22a1] [com.apple.processmanager:front-35286506] CHECKIN: pid=1702
+2026-12-22 15:30:41.075 Df MenuBarIcons[1702:22a1] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=1702 asn=0x0-0x26026 foreground=0
+2026-12-22 15:30:41.076 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058280] activating connection: mach=true listener=false peer=false name=com.apple.lsd.modifydb
+2026-12-22 15:30:41.077 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf0583c0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:41.077 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf0583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:41.077 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf09c000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7bf0583c0.peer[127].0x7bf09c000
+2026-12-22 15:30:41.079 Df MenuBarIcons[1702:22a1] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-22 15:30:41.079 Df MenuBarIcons[1702:22a1] [com.apple.processmanager:front-35286506] Registered, pid=1702 ASN=0x0,0x26026
+2026-12-22 15:30:41.079 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058500] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-22 15:30:41.080 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf058640] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-22 15:30:41.080 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf0583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:41.080 Df MenuBarIcons[1702:22a1] [com.apple.processmanager:front-35286506] BringForward: pid=1702 asn=0x0-0x26026 bringForward=0 foreground=0 uiElement=1 launchedByLS=0 modifiersCount=0 allDisabled=0
+2026-12-22 15:30:41.081 Df MenuBarIcons[1702:22a1] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:41.083 Df MenuBarIcons[1702:22aa] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-22 15:30:41.084 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) Could not get size of EAN data (IOConnectCallScalarMethod kAppleNVMeEANGetSize returned 0xE00002E2)
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) Failed to copy 'aptk' from EAN
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) Failed to copy APTicket properties. Falling back to default policy.
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) Creating default MGSysConfigPolicy
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) CFDictionaryRef copySyscfgDictionary(void) enumeration of <private> failed.
+2026-12-22 15:30:41.085 Df MenuBarIcons[1702:22a1] (libMobileGestalt.dylib) Failed to find key <private>
+2026-12-22 15:30:41.087 Df MenuBarIcons[1702:22a1] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:41.090 Df MenuBarIcons[1702:22a1] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-22 15:30:41.098 Df MenuBarIcons[1702:22a1] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-22 15:30:41.098 Df MenuBarIcons[1702:22a1] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-22 15:30:41.098 Df MenuBarIcons[1702:22a1] [com.apple.runningboard:connection] Initializing connection
+2026-12-22 15:30:41.098 Df MenuBarIcons[1702:22a1] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-22 15:30:41.099 Df MenuBarIcons[1702:22a5] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-22 15:30:41.099 Df MenuBarIcons[1702:22a5] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-22 15:30:41.099 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf0588c0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-22 15:30:41.099 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf0583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:41.099 A  MenuBarIcons[1702:22a4] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:41.100 Df MenuBarIcons[1702:22a5] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-22 15:30:41.100 Df MenuBarIcons[1702:22a5] [com.apple.runningboard:connection] Identity resolved as anon<MenuBarIcons>(501)
+2026-12-22 15:30:41.102 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf0583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:41.110 A  MenuBarIcons[1702:22a4] (AppIntents) appintents:register process
+2026-12-22 15:30:41.110 A  MenuBarIcons[1702:22a1] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:41.110 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058b40] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:41.110 Df MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.110 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf058a00] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:41.110 Df MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:41.110 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf058dc0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:41.111 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf058dc0] Connection returned listener port: 0x6b03
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf058b40] invalidated after the last release of the connection object
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf058a00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:41.112 E  MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.112 E  MenuBarIcons[1702:22a4] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.112 A  MenuBarIcons[1702:22aa] (AppIntents) appintents:register process
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22aa] [com.apple.xpc:connection] [0x7bf058c80] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:41.112 Df MenuBarIcons[1702:22aa] [com.apple.xpc:connection] [0x7bf058dc0] Connection returned listener port: 0x6b03
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf058c80] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.113 A  MenuBarIcons[1702:22a5] (AppIntents) appintents:register process
+2026-12-22 15:30:41.113 E  MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.113 E  MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf059040] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a5] [com.apple.xpc:connection] [0x7bf058dc0] Connection returned listener port: 0x6b03
+2026-12-22 15:30:41.113 A  MenuBarIcons[1702:22a1] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf059400] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf059040] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:41.113 Df MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:41.113 E  MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.113 E  MenuBarIcons[1702:22a5] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.114 A  MenuBarIcons[1702:22aa] (AppIntents) appintents:register process
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22aa] [com.apple.xpc:connection] [0x7bf059540] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22aa] [com.apple.xpc:connection] [0x7bf058dc0] Connection returned listener port: 0x6b03
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf059540] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:41.114 Df MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:41.114 E  MenuBarIcons[1702:22a4] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-22 15:30:41.114 E  MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.114 E  MenuBarIcons[1702:22aa] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:41.115 Df MenuBarIcons[1702:22a1] [com.apple.xpc:connection] [0x7bf059400] invalidated after the last release of the connection object
+2026-12-22 15:30:41.254 A  MenuBarIcons[1702:22aa] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:41.298 A  MenuBarIcons[1600:213f] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:41.298 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc3105a300] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:41.301 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc3105a300] invalidated after the last release of the connection object
+2026-12-22 15:30:41.302 Df MenuBarIcons[1600:213f] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) NSAccessibility Request Received
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a1] [com.apple.CoreAnalytics:client] Entering exit handler.
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a1] [com.apple.CoreAnalytics:client] Queueing exit procedure onto XPC queue. Any further messages sent will be discarded. activeSendTransactions=0
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a4] [com.apple.CoreAnalytics:client] Cancelling XPC connection. Any further reply handler invocations will not retry messages
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a4] [com.apple.xpc:connection] [0x7bf058500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a4] [com.apple.CoreAnalytics:client] XPC connection invalidated (daemon unloaded/disabled)
+2026-12-22 15:30:41.307 Df MenuBarIcons[1702:22a1] [com.apple.CoreAnalytics:client] Exiting exit handler.
+2026-12-22 15:30:41.738 A  MenuBarIcons[1600:213f] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-22 15:30:41.798 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:41.936 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:42.170 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:42.191 A  MenuBarIcons[1600:22e8] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:42.251 A  MenuBarIcons[1600:22e8] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:42.251 A  MenuBarIcons[1600:22e8] (CoreSpotlight) index-items
+2026-12-22 15:30:42.252 Df MenuBarIcons[1600:22e8] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:43.090 Df MenuBarIcons[1600:214c] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2026-12-22 15:30:45.566 Df MenuBarIcons[1600:22e3] [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2026-12-22 15:30:47.480 Df MenuBarIcons[1600:213f] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.backboard.hid-services.xpc
+2026-12-22 15:30:47.480 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc313ecf00] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-22 15:30:47.481 E  MenuBarIcons[1600:214c] [com.apple.BaseBoard:Common] Unable to obtain a task name port right for pid 161: (os/kern) failure (0x5)
+2026-12-22 15:30:47.482 Df MenuBarIcons[1600:214c] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-22 15:30:47.495 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:47.513 A  MenuBarIcons[1600:22d5] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:47.556 A  MenuBarIcons[1600:22d8] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:47.556 A  MenuBarIcons[1600:22d8] (CoreSpotlight) index-items
+2026-12-22 15:30:47.556 Df MenuBarIcons[1600:22d8] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:48.761 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:48.786 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:48.814 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:48.834 A  MenuBarIcons[1600:22d5] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:48.961 A  MenuBarIcons[1600:22d8] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:48.961 A  MenuBarIcons[1600:22d8] (CoreSpotlight) index-items
+2026-12-22 15:30:48.961 Df MenuBarIcons[1600:22d8] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:50.905 A  MenuBarIcons[1600:213f] (AppKit) trackMouse send action on mouseUp
+2026-12-22 15:30:50.905 A  MenuBarIcons[1600:213f] (AppKit) sendActionFrom:
+2026-12-22 15:30:50.906 A  MenuBarIcons[1600:213f] (AppKit) sendAction:
+2026-12-22 15:30:51.173 Df MenuBarIcons[1600:213f] [com.apple.FrontBoard:SceneClient] [com.apple.controlcenter:182AE8D4-FB4E-45A4-B73F-236FD7A21EA3] Sending action(s) in update: NSSceneFenceAction
+2026-12-22 15:30:51.241 A  MenuBarIcons[1600:22d5] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:51.241 A  MenuBarIcons[1600:22d5] (CoreSpotlight) index-items
+2026-12-22 15:30:51.241 Df MenuBarIcons[1600:22d5] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:51.284 A  MenuBarIcons[1600:22d5] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:55.651 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:55.671 Df MenuBarIcons[1600:213f] [com.apple.libxpc.SMAppService:all] Service <private> status: 3
+2026-12-22 15:30:55.751 A  MenuBarIcons[1600:22d8] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:55.788 A  MenuBarIcons[1600:22d8] (CoreSpotlight) end-index-batch
+2026-12-22 15:30:55.789 A  MenuBarIcons[1600:22d8] (CoreSpotlight) index-items
+2026-12-22 15:30:55.789 Df MenuBarIcons[1600:22d8] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-12-22 15:30:57.632 Df MenuBarIcons[1600:213f] (libMobileGestalt.dylib) Failed to find key <private>
+2026-12-22 15:30:57.656 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc316e0780] activating connection: mach=true listener=false peer=false name=com.apple.audio.SystemSoundServer-OSX
+2026-12-22 15:30:59.038 A  MenuBarIcons[2024:27a3] (libsystem_info.dylib) Retrieve User by ID
+2026-12-22 15:30:59.039 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0x104feda80] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-22 15:30:59.039 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0x104feec60] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-22 15:30:59.041 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0x104fef860] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-22 15:30:59.042 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058000] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-22 15:30:59.043 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058140] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-22 15:30:59.049 Df MenuBarIcons[2024:27a3] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-22 15:30:59.049 A  MenuBarIcons[2024:27a3] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:59.049 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058280] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:59.051 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058280] invalidated after the last release of the connection object
+2026-12-22 15:30:59.056 Df MenuBarIcons[2024:27a3] [com.apple.SkyLight:default] server port 0x0000320b, session port 0x0000320b
+2026-12-22 15:30:59.059 Df MenuBarIcons[2024:27a3] [com.apple.SkyLight:default] New connection 0x218e7 main
+2026-12-22 15:30:59.061 Df MenuBarIcons[2024:27a3] [com.apple.processmanager:front-35286506] CHECKIN: pid=2024
+2026-12-22 15:30:59.064 Df MenuBarIcons[2024:27a3] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=2024 asn=0x0-0x2b02b foreground=0
+2026-12-22 15:30:59.064 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058280] activating connection: mach=true listener=false peer=false name=com.apple.lsd.modifydb
+2026-12-22 15:30:59.065 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa70583c0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:59.065 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa70583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:59.066 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa709c000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0xaa70583c0.peer[127].0xaa709c000
+2026-12-22 15:30:59.068 Df MenuBarIcons[2024:27a3] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-22 15:30:59.068 Df MenuBarIcons[2024:27a3] [com.apple.processmanager:front-35286506] Registered, pid=2024 ASN=0x0,0x2b02b
+2026-12-22 15:30:59.068 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058500] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-22 15:30:59.070 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7058640] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-22 15:30:59.071 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa70583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:59.071 Df MenuBarIcons[2024:27a3] [com.apple.processmanager:front-35286506] BringForward: pid=2024 asn=0x0-0x2b02b bringForward=0 foreground=0 uiElement=1 launchedByLS=0 modifiersCount=0 allDisabled=0
+2026-12-22 15:30:59.072 Df MenuBarIcons[2024:27a3] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:59.073 Df MenuBarIcons[2024:27ac] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-22 15:30:59.087 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-22 15:30:59.088 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) Could not get size of EAN data (IOConnectCallScalarMethod kAppleNVMeEANGetSize returned 0xE00002E2)
+2026-12-22 15:30:59.088 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) Failed to copy 'aptk' from EAN
+2026-12-22 15:30:59.088 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) Failed to copy APTicket properties. Falling back to default policy.
+2026-12-22 15:30:59.088 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) Creating default MGSysConfigPolicy
+2026-12-22 15:30:59.089 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) CFDictionaryRef copySyscfgDictionary(void) enumeration of <private> failed.
+2026-12-22 15:30:59.089 Df MenuBarIcons[2024:27a3] (libMobileGestalt.dylib) Failed to find key <private>
+2026-12-22 15:30:59.090 Df MenuBarIcons[2024:27a3] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-22 15:30:59.090 Df MenuBarIcons[2024:27a3] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27a3] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27a3] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27a3] [com.apple.runningboard:connection] Initializing connection
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27a3] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27ad] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27ad] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-22 15:30:59.093 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa70588c0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-22 15:30:59.094 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa70583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:59.094 A  MenuBarIcons[2024:27b2] (RunningBoardServices) didChangeInheritances
+2026-12-22 15:30:59.094 Df MenuBarIcons[2024:27ad] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-22 15:30:59.094 Df MenuBarIcons[2024:27ad] [com.apple.runningboard:connection] Identity resolved as anon<MenuBarIcons>(501)
+2026-12-22 15:30:59.096 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa70583c0] Connection returned listener port: 0x4403
+2026-12-22 15:30:59.103 A  MenuBarIcons[2024:27ac] (AppIntents) appintents:register process
+2026-12-22 15:30:59.104 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.104 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7058780] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:59.104 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:59.104 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7058b40] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-22 15:30:59.104 A  MenuBarIcons[2024:27a3] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:59.104 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058c80] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:59.106 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7058b40] Connection returned listener port: 0x6b03
+2026-12-22 15:30:59.106 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058c80] invalidated after the last release of the connection object
+2026-12-22 15:30:59.108 A  MenuBarIcons[2024:27a3] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:59.108 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058f00] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7058780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:59.109 E  MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.109 E  MenuBarIcons[2024:27ac] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27b2] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.109 A  MenuBarIcons[2024:27b2] (AppIntents) appintents:register process
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27b2] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27b2] [com.apple.xpc:connection] [0xaa7059180] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27b2] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27b2] [com.apple.xpc:connection] [0xaa7058b40] Connection returned listener port: 0x6b03
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7059180] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:59.109 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:59.110 E  MenuBarIcons[2024:27b2] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.110 A  MenuBarIcons[2024:27ac] (AppIntents) appintents:register process
+2026-12-22 15:30:59.110 E  MenuBarIcons[2024:27b2] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7059400] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27a3] [com.apple.xpc:connection] [0xaa7058f00] invalidated after the last release of the connection object
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7058b40] Connection returned listener port: 0x6b03
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7059400] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:59.110 E  MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.110 E  MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.110 A  MenuBarIcons[2024:27ad] (AppIntents) appintents:register process
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7058f00] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+2026-12-22 15:30:59.110 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7058b40] Connection returned listener port: 0x6b03
+2026-12-22 15:30:59.111 Df MenuBarIcons[2024:27ac] [com.apple.xpc:connection] [0xaa7058f00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-22 15:30:59.111 Df MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Process Instance Registry XPC connection has been interrupted
+2026-12-22 15:30:59.111 E  MenuBarIcons[2024:27ac] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-22 15:30:59.111 E  MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.111 E  MenuBarIcons[2024:27ad] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-22 15:30:59.181 A  MenuBarIcons[1600:213f] (TCC) TCCAccessRequest() IPC
+2026-12-22 15:30:59.181 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc316e08c0] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-22 15:30:59.182 Df MenuBarIcons[1600:213f] [com.apple.xpc:connection] [0xc316e08c0] invalidated after the last release of the connection object
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27a3] [com.apple.CoreAnalytics:client] Entering exit handler.
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27a3] [com.apple.CoreAnalytics:client] Queueing exit procedure onto XPC queue. Any further messages sent will be discarded. activeSendTransactions=0
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27ad] [com.apple.CoreAnalytics:client] Cancelling XPC connection. Any further reply handler invocations will not retry messages
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27ad] [com.apple.xpc:connection] [0xaa7058500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27ad] [com.apple.CoreAnalytics:client] XPC connection invalidated (daemon unloaded/disabled)
+2026-12-22 15:30:59.183 Df MenuBarIcons[2024:27a3] [com.apple.CoreAnalytics:client] Exiting exit handler.

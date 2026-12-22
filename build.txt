@@ -1,0 +1,2 @@
+build/MenuBarIcons.app: replacing existing signature
+build/DummyStatus.app: replacing existing signature

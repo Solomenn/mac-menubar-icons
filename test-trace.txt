@@ -1,0 +1,97 @@
+++ dirname ci/test.sh
++ cd ci/..
++ S=shots
++ mkdir -p shots
++ B=build
++ APP=/Applications/MenuBarIcons.app
++ open build/DummyStatus.app
++ sleep 2
++ open /Applications/MenuBarIcons.app
++ sleep 6
++ shot 01-start
++ screencapture -x shots/01-start.png
++ pgrep -x MenuBarIcons
++ say 'running: yes (want yes)'
++ echo 'running: yes (want yes)'
++ tee -a shots/result.txt
+running: yes (want yes)
++ /Applications/MenuBarIcons.app/Contents/MacOS/MenuBarIcons --diagnose
+++ grep $'�\220\215�\215\225�\216��\217�' shots/diagnose-1.txt
++ say 'diagnose api line: 名单接口：找不到 (want 找不到 on macOS 26)'
++ echo 'diagnose api line: 名单接口：找不到 (want 找不到 on macOS 26)'
++ tee -a shots/result.txt
+diagnose api line: 名单接口：找不到 (want 找不到 on macOS 26)
+++ grep '^辅助功能' shots/diagnose-1.txt
++ say 'diagnose ax line: 辅助功能：已打开 (want 已打开)'
++ echo 'diagnose ax line: 辅助功能：已打开 (want 已打开)'
++ tee -a shots/result.txt
+diagnose ax line: 辅助功能：已打开 (want 已打开)
+++ grep -c ' #[0-9]' shots/diagnose-1.txt
++ say 'menu bar icons read: 8 (want > 0)'
++ tee -a shots/result.txt
++ echo 'menu bar icons read: 8 (want > 0)'
+menu bar icons read: 8 (want > 0)
++ read X Y
+++ python3 -
++ say 'own icon center: 713 15 (want a point on the menu bar)'
++ echo 'own icon center: 713 15 (want a point on the menu bar)'
++ tee -a shots/result.txt
+own icon center: 713 15 (want a point on the menu bar)
++ '[' -n 713 ']'
++ build/Mouse click 713 15
++ sleep 1.5
++ shot 02-menu-from-icon
++ screencapture -x shots/02-menu-from-icon.png
++ build/Mouse click 819 98
++ sleep 1
++ shot 03-after-toggle-off
++ screencapture -x shots/03-after-toggle-off.png
+++ defaults read com.solomenn.menubaricons hiddenBundles
+++ tr -d '\n '
++ say 'hidden after toggle: ("com.solomenn.dummystatus") (want com.solomenn.dummystatus in it)'
++ echo 'hidden after toggle: ("com.solomenn.dummystatus") (want com.solomenn.dummystatus in it)'
++ tee -a shots/result.txt
+hidden after toggle: ("com.solomenn.dummystatus") (want com.solomenn.dummystatus in it)
++ build/Mouse click 819 98
++ sleep 1
+++ defaults read com.solomenn.menubaricons hiddenBundles
+++ tr -d '\n '
++ say 'hidden after toggle back: () (want empty)'
++ echo 'hidden after toggle back: () (want empty)'
++ tee -a shots/result.txt
+hidden after toggle back: () (want empty)
++ build/Mouse key 53 0 0
++ sleep 1
++ build/Mouse click 713 15
++ sleep 1.5
++ build/Mouse click 597 98
++ sleep 2
++ shot 04-after-click-name
++ screencapture -x shots/04-after-click-name.png
++ build/Mouse key 53 0 0
++ sleep 1.5
++ shot 04b-after-esc
++ screencapture -x shots/04b-after-esc.png
++ grep -q '收起 com.solomenn.dummystatus（菜单关掉了）' /Users/runner/Library/Logs/MenuBarIcons.log
++ say 'menu closed detected: yes (want yes)'
++ echo 'menu closed detected: yes (want yes)'
++ tee -a shots/result.txt
+menu closed detected: yes (want yes)
++ build/Mouse move 600 400
++ sleep 0.3
++ build/Mouse chord 46 0 0
++ sleep 1.5
++ shot 05-menu-from-hotkey
++ screencapture -x shots/05-menu-from-hotkey.png
++ build/Mouse key 53 0 0
++ sleep 1
++ shot 06-closed
++ screencapture -x shots/06-closed.png
++ pgrep -x MenuBarIcons
++ say 'still running at end: yes (want yes)'
++ echo 'still running at end: yes (want yes)'
++ tee -a shots/result.txt
+still running at end: yes (want yes)
++ /Applications/MenuBarIcons.app/Contents/MacOS/MenuBarIcons --diagnose
++ cp /Users/runner/Library/Logs/MenuBarIcons.log shots/
++ log show --last 3m --predicate 'process == "MenuBarIcons"' --style compact
