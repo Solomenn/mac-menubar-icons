@@ -277,7 +277,7 @@ final class Scanner {
 ///   2. 0.6 秒后读它的图标位置：看得到 → 第 4 步；看不到（被刘海挡住、挤出菜单栏）→ 第 3 步
 ///   3. 只留它一个程序的图标，重新交名单，0.6 秒后再读位置
 ///   4. 用辅助功能“按”一下这个图标 → 它的菜单弹出来
-///   5. 等它的菜单关掉（见 watch），把它从“临时放出来”里拿掉、取消“只留它一个”，重新交名单 → 图标回到原来的样子
+///   5. 等它的菜单关掉（见 watch：问这个图标下面有没有展开的菜单），把它从“临时放出来”里拿掉、取消“只留它一个”，重新交名单 → 图标回到原来的样子
 final class Opener {
     static let shared = Opener()
     private var current: String?
@@ -319,37 +319,44 @@ final class Opener {
     }
 
     private func press(_ icon: MenuIcon) {
-        let before = windowNumbers(of: icon.pid)
+        AXUIElementSetMessagingTimeout(icon.element, 0.5)
         let r = AXUIElementPerformAction(icon.element, kAXPressAction as CFString)
+        // 菜单弹出后，程序要一直跟着鼠标走菜单，来不及回话，所以这里常常是 -25204（等回话超时），菜单其实已经开了
         Log.add("按下 \(icon.bundle) 的第 \(icon.index) 个图标，结果 \(r.rawValue)，位置 \(icon.frame)")
-        watch(pid: icon.pid, before: before, gen: generation)
+        watch(icon: icon, gen: generation)
     }
 
-    /// 这个进程现在在屏幕上的窗口编号。
-    private func windowNumbers(of pid: pid_t) -> Set<Int> {
-        guard let list = CGWindowListCopyWindowInfo([.optionOnScreenOnly], kCGNullWindowID) as? [[String: Any]] else { return [] }
-        return Set(list.compactMap { w in
-            (w[kCGWindowOwnerPID as String] as? pid_t) == pid ? w[kCGWindowNumber as String] as? Int : nil
-        })
+    /// 这个图标下面现在有没有展开的菜单：
+    ///   图标的子元素里有 AXMenu → 有（返回 true）
+    ///   没有 AXMenu → 没有（返回 false）
+    ///   程序 0.3 秒内没回话 → 不知道（返回 nil）
+    private func menuIsOpen(_ icon: MenuIcon) -> Bool? {
+        AXUIElementSetMessagingTimeout(icon.element, 0.3)
+        var v: CFTypeRef?
+        let r = AXUIElementCopyAttributeValue(icon.element, kAXChildrenAttribute as CFString, &v)
+        if r == .noValue || r == .attributeUnsupported { return false }
+        guard r == .success, let children = v as? [AXUIElement] else { return nil }
+        return children.contains { AX.string($0, kAXRoleAttribute) == kAXMenuRole }
     }
 
-    /// 等菜单关掉。每 0.3 秒看一次这个进程有没有“按之前没有的新窗口”（弹出的菜单就是一个新窗口）：
-    ///   1.5 秒内出现了新窗口 → 等这些新窗口都消失，再过 0.3 秒收起
-    ///   1.5 秒内一直没有新窗口（有的程序的菜单不算它自己的窗口）→ 等用户下一次松开鼠标或按 Esc，再过 1 秒收起
+    /// 等菜单关掉。每 0.3 秒问一次这个图标下面有没有展开的菜单：
+    ///   问到“有” → 记下来，之后问到“没有”就收起
+    ///   1.5 秒内一次“有”都没问到（有的程序点开的不是菜单，是自己画的小窗口）→ 改成等用户下一次松开鼠标或按 Esc、回车，再过 1 秒收起
     ///   不管哪种，最多等 2 分钟
-    private func watch(pid: pid_t, before: Set<Int>, gen: Int) {
+    private func watch(icon: MenuIcon, gen: Int) {
         let started = Date()
-        var seen: Set<Int> = []
+        var sawMenu = false
         var fallbackArmed = false
         watchTimer = Timer.scheduledTimer(withTimeInterval: 0.3, repeats: true) { [weak self] _ in
-            guard let self else { return }
-            let now = self.windowNumbers(of: pid).subtracting(before)
+            guard let self, self.generation == gen else { return }
+            let open = self.menuIsOpen(icon)
             let elapsed = Date().timeIntervalSince(started)
-            if !now.isEmpty { seen.formUnion(now) }
-            if !seen.isEmpty, now.isEmpty {
+            if open == true { sawMenu = true }
+            if sawMenu, open == false {
                 self.finish("菜单关掉了")
-            } else if seen.isEmpty, elapsed > 1.5, !fallbackArmed {
+            } else if !sawMenu, elapsed > 1.5, !fallbackArmed {
                 fallbackArmed = true
+                Log.add("问不到 \(icon.bundle) 的菜单，改成等下一次点击或按键")
                 self.mouseMonitor = NSEvent.addGlobalMonitorForEvents(matching: [.leftMouseUp, .rightMouseUp, .keyDown]) { e in
                     if e.type == .keyDown, e.keyCode != UInt16(kVK_Escape), e.keyCode != UInt16(kVK_Return) { return }
                     DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {

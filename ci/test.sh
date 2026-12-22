@@ -55,6 +55,7 @@ if [ -n "$X" ]; then
   $B/Mouse click 597 98
   sleep 2
   shot 04-after-click-name
+  grep -q "收起 com.solomenn.dummystatus" ~/Library/Logs/MenuBarIcons.log && say "closed too early (menu still open): yes (want no)" || say "closed too early (menu still open): no (want no)"
   $B/Mouse key 53 0 0
   sleep 1.5
   shot 04b-after-esc
