@@ -431,9 +431,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             button.image?.isTemplate = true
             // 不用 statusItem.menu：那样列表弹出时本程序还不在最前面，开关是灰的；
             //   在列表弹出的过程中再把本程序放到最前面，列表会被系统收掉。所以改成：点小图标 → 先放到最前面 → 再弹出列表
+            //   松开鼠标后才弹出，弹出前等本程序真的到了最前面（不然正在变成最前面时弹出的列表也会被收掉）
             button.target = self
             button.action = #selector(statusClicked)
-            button.sendAction(on: [.leftMouseDown, .rightMouseDown])
+            button.sendAction(on: [.leftMouseUp, .rightMouseUp])
         }
         menu.delegate = self
         menu.autoenablesItems = false
@@ -492,7 +493,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let screen = NSScreen.screens.first(where: { $0.frame.contains(at) }) {
             at.y = max(at.y, screen.visibleFrame.minY + menu.size.height)
         }
-        menu.popUp(positioning: nil, at: at, in: nil)
+        whenActive(tries: 20) { self.menu.popUp(positioning: nil, at: at, in: nil) }
     }
 
     /// 点菜单栏上的小图标：先把本程序放到最前面，再在小图标下面弹出列表。
@@ -501,9 +502,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         rememberFrontApp()
         NSApp.activate(ignoringOtherApps: true)
         rebuild()
-        button.highlight(true)
-        menu.popUp(positioning: nil, at: NSPoint(x: 0, y: button.bounds.height + 4), in: button)
-        button.highlight(false)
+        whenActive(tries: 20) {
+            button.highlight(true)
+            self.menu.popUp(positioning: nil, at: NSPoint(x: 0, y: button.bounds.height + 4), in: button)
+            button.highlight(false)
+        }
+    }
+
+    /// 等本程序到了最前面再做 action：每 0.02 秒看一次，最多看 tries 次，到时候不管到没到都做。
+    private func whenActive(tries: Int, _ action: @escaping () -> Void) {
+        if NSApp.isActive || tries <= 0 {
+            DispatchQueue.main.async(execute: action)
+            return
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.02) { self.whenActive(tries: tries - 1, action) }
     }
 
     private func rememberFrontApp() {
