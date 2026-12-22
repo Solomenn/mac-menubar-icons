@@ -429,10 +429,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let button = statusItem.button {
             button.image = NSImage(systemSymbolName: "menubar.rectangle", accessibilityDescription: "菜单栏图标")
             button.image?.isTemplate = true
+            // 不用 statusItem.menu：那样列表弹出时本程序还不在最前面，开关是灰的；
+            //   在列表弹出的过程中再把本程序放到最前面，列表会被系统收掉。所以改成：点小图标 → 先放到最前面 → 再弹出列表
+            button.target = self
+            button.action = #selector(statusClicked)
+            button.sendAction(on: [.leftMouseDown, .rightMouseDown])
         }
         menu.delegate = self
         menu.autoenablesItems = false
-        statusItem.menu = menu
 
         // 没有辅助功能权限时弹出系统的提示（只读程序列表要用；藏图标本身不需要）
         let opts = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary
@@ -491,6 +495,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         menu.popUp(positioning: nil, at: at, in: nil)
     }
 
+    /// 点菜单栏上的小图标：先把本程序放到最前面，再在小图标下面弹出列表。
+    @objc func statusClicked() {
+        guard let button = statusItem.button else { return }
+        rememberFrontApp()
+        NSApp.activate(ignoringOtherApps: true)
+        rebuild()
+        button.highlight(true)
+        menu.popUp(positioning: nil, at: NSPoint(x: 0, y: button.bounds.height + 4), in: button)
+        button.highlight(false)
+    }
+
     private func rememberFrontApp() {
         let front = NSWorkspace.shared.frontmostApplication
         if front?.processIdentifier != ProcessInfo.processInfo.processIdentifier { previousApp = front }
@@ -498,10 +513,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     func menuWillOpen(_ menu: NSMenu) {
         menuOpen = true
-        if !NSApp.isActive {
-            rememberFrontApp()
-            NSApp.activate(ignoringOtherApps: true)
-        }
         rebuild()
         Scanner.shared.refresh()
     }
