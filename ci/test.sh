@@ -68,4 +68,5 @@ shot 06-closed
 
 pgrep -x MenuBarIcons >/dev/null && say "still running at end: yes (want yes)" || say "still running at end: no (want yes)"
 $APP/Contents/MacOS/MenuBarIcons --diagnose > $S/diagnose-2.txt 2>&1
+cp ~/Library/Logs/MenuBarIcons.log $S/ 2>/dev/null
 log show --last 3m --predicate 'process == "MenuBarIcons"' --style compact > $S/app-log.txt 2>&1 || true

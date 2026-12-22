@@ -50,15 +50,23 @@ enum Settings {
 
 // MARK: - Log
 
-/// 最近 200 行运行记录，诊断信息里会带上。
+/// 运行记录：最近 200 行留在内存里（诊断信息里会带上），每一行也追加写进 ~/Library/Logs/MenuBarIcons.log。
 enum Log {
     static var lines: [String] = []
+    static let file = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/Logs/MenuBarIcons.log")
     static func add(_ s: String) {
         let f = DateFormatter()
-        f.dateFormat = "HH:mm:ss.SSS"
-        lines.append("\(f.string(from: Date())) \(s)")
+        f.dateFormat = "yyyy-MM-dd HH:mm:ss.SSS"
+        let line = "\(f.string(from: Date())) \(s)"
+        lines.append(line)
         if lines.count > 200 { lines.removeFirst(lines.count - 200) }
-        NSLog("[MenuBarIcons] %@", s)
+        if let h = try? FileHandle(forWritingTo: file) {
+            h.seekToEndOfFile()
+            h.write((line + "\n").data(using: .utf8)!)
+            try? h.close()
+        } else {
+            try? (line + "\n").write(to: file, atomically: true, encoding: .utf8)
+        }
     }
 }
 
@@ -493,6 +501,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let screen = NSScreen.screens.first(where: { $0.frame.contains(at) }) {
             at.y = max(at.y, screen.visibleFrame.minY + menu.size.height)
         }
+        Log.add("按了 ⌃⌥M")
         whenActive(tries: 20) { self.menu.popUp(positioning: nil, at: at, in: nil) }
     }
 
@@ -502,10 +511,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         rememberFrontApp()
         NSApp.activate(ignoringOtherApps: true)
         rebuild()
+        Log.add("点了小图标，最前面的程序原来是 \(previousApp?.bundleIdentifier ?? "本程序")")
         whenActive(tries: 20) {
+            // 小图标在屏幕上的位置 → 列表的左上角放在小图标左下角往下 4 点
+            guard let window = button.window else { return }
+            let r = window.convertToScreen(button.convert(button.bounds, to: nil))
             button.highlight(true)
-            self.menu.popUp(positioning: nil, at: NSPoint(x: 0, y: button.bounds.height + 4), in: button)
+            let shown = self.menu.popUp(positioning: nil, at: NSPoint(x: r.minX, y: r.minY - 4), in: nil)
             button.highlight(false)
+            Log.add("小图标的列表收起了（弹出\(shown ? "成功" : "失败")，本程序\(NSApp.isActive ? "在" : "不在")最前面）")
         }
     }
 
