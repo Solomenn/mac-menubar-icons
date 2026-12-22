@@ -1,0 +1,64 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 机器信息
+        run: |
+          mkdir -p shots
+          { sw_vers; csrutil status; swiftc --version; ls /System/Library/PrivateFrameworks | grep -i menubar; } 2>&1 | tee shots/machine.txt
+
+      - name: 编译
+        run: bash ci/build.sh 2>&1 | tee shots/build.txt; exit ${PIPESTATUS[0]}
+
+      - name: 测试安装脚本（固定签名），装进「应用程序」
+        run: |
+          # 装两次：第一次生成证书并签名，第二次复用同一张证书 → 两次的签名要求要一模一样，并且是按证书认
+          ( cd build && ditto -c -k --keepParent MenuBarIcons.app ../mbi-test.zip )
+          {
+            MBI_ZIP=$PWD/mbi-test.zip MBI_APPS=$PWD/inst1 MBI_NOOPEN=1 bash install.sh
+            MBI_ZIP=$PWD/mbi-test.zip MBI_NOOPEN=1 bash install.sh
+            R1=$(codesign -d -r- inst1/MenuBarIcons.app 2>&1 | grep designated)
+            R2=$(codesign -d -r- /Applications/MenuBarIcons.app 2>&1 | grep designated)
+            codesign --verify --deep --strict /Applications/MenuBarIcons.app && echo "verify ok"
+            [ "$R1" = "$R2" ] && echo "same requirement: yes (want yes)" || echo "same requirement: no (want yes)"
+            echo "$R2" | grep -q "certificate leaf" && echo "by certificate: yes (want yes)" || echo "by certificate: no (want yes)"
+          } 2>&1 | tee shots/install.txt
+          rm -rf inst1 mbi-test.zip
+
+      - name: 打开权限
+        run: sudo python3 ci/grant.py "$PWD" 2>&1 | tee shots/grant.txt
+
+      - name: 模拟操作并截图
+        run: bash ci/test.sh > shots/test-trace.txt 2>&1
+
+      - name: 截图推到 ci-shots 分支
+        if: always()
+        run: |
+          echo "${GITHUB_SHA}" > shots/sha.txt
+          cd shots
+          git init -q -b ci-shots
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit -qm "shots ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ci-shots
+
+      - name: 发布到 Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd build
+          ditto -c -k --keepParent MenuBarIcons.app MenuBarIcons.zip
+          gh release view latest >/dev/null 2>&1 && gh release upload latest MenuBarIcons.zip --clobber && exit 0
+          gh release create latest MenuBarIcons.zip --title "MenuBarIcons 最新版" --notes "用 README 里的一行命令安装。" \
+            || { sleep 5; gh release upload latest MenuBarIcons.zip --clobber; }
