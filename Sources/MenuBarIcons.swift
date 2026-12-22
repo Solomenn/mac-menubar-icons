@@ -463,6 +463,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let button = statusItem.button {
             button.image = NSImage(systemSymbolName: "menubar.rectangle", accessibilityDescription: "菜单栏图标")
             button.image?.isTemplate = true
+        }
         menu.delegate = self
         menu.autoenablesItems = false
         statusItem.menu = menu
