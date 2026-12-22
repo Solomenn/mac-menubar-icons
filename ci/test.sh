@@ -36,7 +36,24 @@ if [ -n "$X" ]; then
   $B/Mouse click $X $Y
   sleep 1.5
   shot 02-menu-from-icon
+  # 列表第一行程序是 Spotlight（这台机器上只有它）：点它的开关 → 设置里记下藏起 com.apple.Spotlight
+  #   （位置是照 1024x768 屏幕上的截图量的：开关中心 815,98，名字 597,98）
+  $B/Mouse click 815 98
+  sleep 1
+  shot 03-after-toggle-off
+  say "hidden after toggle: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want com.apple.Spotlight in it)"
+  $B/Mouse click 815 98   # 再点一次 → 恢复显示
+  sleep 1
+  say "hidden after toggle back: $(defaults read com.solomenn.menubaricons hiddenBundles 2>&1 | tr -d '\n ') (want empty)"
   $B/Mouse key 53 0 0   # Esc 收起列表
+  sleep 1
+  # 点名字 → 按下 Spotlight 的菜单栏图标 → 搜索框弹出来
+  $B/Mouse click $X $Y
+  sleep 1.5
+  $B/Mouse click 597 98
+  sleep 2
+  shot 04-after-click-name
+  $B/Mouse key 53 0 0
   sleep 1
 fi
 
@@ -44,10 +61,11 @@ $B/Mouse move 600 400
 sleep 0.3
 $B/Mouse chord 46 0 0   # ⌃⌥M
 sleep 1.5
-shot 03-menu-from-hotkey
+shot 05-menu-from-hotkey
 $B/Mouse key 53 0 0
 sleep 1
-shot 04-closed
+shot 06-closed
 
 pgrep -x MenuBarIcons >/dev/null && say "still running at end: yes (want yes)" || say "still running at end: no (want yes)"
-log show --last 2m --predicate 'process == "MenuBarIcons"' --style compact > $S/app-log.txt 2>&1 || true
+$APP/Contents/MacOS/MenuBarIcons --diagnose > $S/diagnose-2.txt 2>&1
+log show --last 3m --predicate 'process == "MenuBarIcons"' --style compact > $S/app-log.txt 2>&1 || true

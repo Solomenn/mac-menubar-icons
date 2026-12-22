@@ -393,9 +393,9 @@ final class RowView: NSView {
             ]))
         }
         titleButton.attributedTitle = text
-        titleButton.isEnabled = canOpen
+        // 不能打开菜单的行（系统图标、有好几个图标的程序那一行）：名字照常显示成黑字，只是点了没反应
         titleButton.target = self
-        titleButton.action = #selector(openClicked)
+        titleButton.action = canOpen ? #selector(openClicked) : nil
         addSubview(titleButton)
 
         toggle.frame = NSRect(x: 262, y: 4, width: 44, height: 20)
@@ -419,6 +419,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     var statusItem: NSStatusItem!
     let menu = NSMenu()
     var menuOpen = false
+    /// 打开列表前最前面的程序：列表收起后把它放回最前面（本程序要先变成最前面的程序，列表里的开关才是彩色的、点得动）。
+    var previousApp: NSRunningApplication?
     var hotKeyRef: EventHotKeyRef?
 
     func applicationDidFinishLaunching(_ note: Notification) {
@@ -477,18 +479,45 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }, 1, &spec, nil, nil)
     }
 
+    /// 在鼠标位置弹出列表；鼠标下面放不下整张列表时，往上挪到刚好放得下。
     func popUpAtMouse() {
+        rememberFrontApp()
         NSApp.activate(ignoringOtherApps: true)
-        menu.popUp(positioning: nil, at: NSEvent.mouseLocation, in: nil)
+        rebuild()
+        var at = NSEvent.mouseLocation
+        if let screen = NSScreen.screens.first(where: { $0.frame.contains(at) }) {
+            at.y = max(at.y, screen.visibleFrame.minY + menu.size.height)
+        }
+        menu.popUp(positioning: nil, at: at, in: nil)
+    }
+
+    private func rememberFrontApp() {
+        let front = NSWorkspace.shared.frontmostApplication
+        if front?.processIdentifier != ProcessInfo.processInfo.processIdentifier { previousApp = front }
     }
 
     func menuWillOpen(_ menu: NSMenu) {
         menuOpen = true
+        if !NSApp.isActive {
+            rememberFrontApp()
+            NSApp.activate(ignoringOtherApps: true)
+        }
         rebuild()
         Scanner.shared.refresh()
     }
 
-    func menuDidClose(_ menu: NSMenu) { menuOpen = false }
+    /// 列表收起后：把原来最前面的程序放回最前面。点了程序名字时不放，由那个程序的菜单接手。
+    func menuDidClose(_ menu: NSMenu) {
+        menuOpen = false
+        let back = previousApp
+        previousApp = nil
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) {
+            if !self.opening { back?.activate() }
+        }
+    }
+
+    /// 点了程序名字、正要打开它的菜单
+    var opening = false
 
     /// 重新生成列表：
     ///   提示行（没有辅助功能权限、不是 macOS 27、macOS 报错）
@@ -571,9 +600,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                         open: @escaping () -> Void, toggle: @escaping (Bool) -> Void) {
         let row = RowView(icon: icon, title: title, detail: detail, isOn: isOn, canOpen: canOpen)
         row.onOpen = { [weak self] in
+            self?.opening = true
             self?.menu.cancelTracking()
             // 等列表收起来再按别人的图标，不然别人的菜单会被列表挡住
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { open() }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { self?.opening = false; open() }
         }
         row.onToggle = toggle
         let item = NSMenuItem()
@@ -589,6 +619,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     @objc private func openSub(_ sender: NSMenuItem) {
+        opening = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { self.opening = false }
         guard let pair = sender.representedObject as? [Any], let bundle = pair[0] as? String, let index = pair[1] as? Int else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { Opener.shared.open(bundle: bundle, index: index) }
     }
