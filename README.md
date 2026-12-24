@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="MenuBarIcons 图标">
+
 # MenuBarIcons for Mac
 
 管理 Mac 菜单栏右边那一排图标：在一张列表里决定每个程序的图标显示还是藏起来，藏起来的图标点名字就能打开它的菜单。
