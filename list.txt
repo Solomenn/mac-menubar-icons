@@ -1,0 +1,14 @@
+1 list given at start: yes (want yes)
+1 dummy in list before it opens: no (want no)
+1 dummy in list after it opens: yes (want yes)
+1 lists given for reopening: 0 (want 0)
+ci/test-list.sh: line 13:  1595 Terminated: 15          DYLD_FRAMEWORK_PATH=$PWD/build/fake FAKE_MENUBAR_OUT=$OUT "$BIN" > /dev/null 2>&1
+2 list given at start: no (want no)
+2 list given after dummy opens: yes (want yes)
+2 dummy in list: no (want no)
+ci/test-list.sh: line 42:  1854 Terminated: 15          DYLD_FRAMEWORK_PATH=$PWD/build/fake FAKE_MENUBAR_OUT=$OUT "$BIN" > /dev/null 2>&1
+2026-12-27 09:22:31.607 交名单（启动）：藏起来的程序 ["com.apple.finder"]，显示的系统图标 [0, 1, 2, 3, 4, 5, 6, 7, 8]
+2026-12-27 09:22:31.609 启动：接口找到了，辅助功能已打开
+2026-12-27 09:22:35.520 交名单（com.solomenn.dummystatus 打开了）：藏起来的程序 ["com.apple.finder"]，显示的系统图标 [0, 1, 2, 3, 4, 5, 6, 7, 8]
+2026-12-27 09:22:45.278 启动：接口找到了，辅助功能已打开
+2026-12-27 09:22:49.264 交名单（com.solomenn.dummystatus 打开了）：藏起来的程序 ["com.solomenn.dummystatus"]，显示的系统图标 [0, 1, 2, 3, 4, 5, 6, 7, 8]
