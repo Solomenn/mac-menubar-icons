@@ -152,6 +152,24 @@ final class Engine {
         let hiddenNames = running.subtracting(bundles).sorted()
         Log.add("交名单（\(why)）：藏起来的程序 \(hiddenNames)，显示的系统图标 \(sys)")
     }
+
+    /// 对一遍正在运行的程序和正在生效的名单，名单过时了就重新交。
+    /// 有没有哪个正在运行的程序，它的图标现在的样子和开关不一致？
+    ///   名单生效中，这个程序的开关开着，但名单里没有它（图标被误藏）→ 重新交名单，它的图标出现
+    ///   现在没交名单，这个程序的开关关着（图标该藏却显示着）→ 交名单，它的图标藏起来
+    ///   都没有 → 什么都不做
+    /// 例子：16:48 交了名单 → 17:05 Snow 打开，它不在名单里，图标被 macOS 藏起来 → 这里发现少了 Snow，重新交名单 → 雪花图标出现
+    /// 不能有界面的后台进程（activationPolicy 是 .prohibited）不看：它们开开关关很频繁，跟着重新交名单会让菜单栏反复重排。
+    func applyIfOutdated() {
+        guard available else { return }
+        let running = Set(NSWorkspace.shared.runningApplications.filter { $0.activationPolicy != .prohibited }.compactMap(\.bundleIdentifier))
+        let hidden = Settings.hiddenBundles.subtracting(temporarilyShown)
+        let wrong = activeKey == nil
+            ? running.intersection(hidden)
+            : running.subtracting(hidden).subtracting(activeBundles)
+        if wrong.isEmpty { return }
+        apply("\(wrong.sorted().joined(separator: "、")) 打开了")
+    }
 }
 
 // MARK: - Scanner
@@ -464,6 +482,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     let menu = NSMenu()
     var menuOpen = false
     var hotKeyRef: EventHotKeyRef?
+    /// 盯着“正在运行的程序”这张表的句柄；它一释放就不再收到变化，所以要一直留着。
+    var runningAppsObservation: NSKeyValueObservation?
 
     func applicationDidFinishLaunching(_ note: Notification) {
         AppDelegate.shared = self
@@ -497,8 +517,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             Engine.shared.apply("\(b) 退出了")
             Scanner.shared.refresh()
         }
-        // 每 15 秒读一次列表，打开列表时就不用等
-        Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { _ in Scanner.shared.refresh() }
+        // 纯菜单栏程序（不在程序坞里显示，例如 Snow）打开时，macOS 不发上面的“打开了”通知，
+        //   但“正在运行的程序”这张表会变，所以盯着这张表：一变就对一遍名单
+        runningAppsObservation = NSWorkspace.shared.observe(\.runningApplications) { _, _ in
+            DispatchQueue.main.async { Engine.shared.applyIfOutdated() }
+        }
+        // 每 15 秒读一次列表，打开列表时就不用等；同时再对一遍名单，
+        //   补上刚打开时还是后台进程、过一会儿才变成菜单栏程序的那些
+        Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { _ in
+            Engine.shared.applyIfOutdated()
+            Scanner.shared.refresh()
+        }
 
         registerHotKey()
         Engine.shared.apply("启动")

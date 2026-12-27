@@ -37,6 +37,9 @@ jobs:
           } 2>&1 | tee shots/install.txt
           rm -rf inst1 mbi-test.zip
 
+      - name: 测试名单会跟着纯菜单栏程序更新（用假的名单接口）
+        run: bash ci/test-list.sh 2>&1 | tee shots/list.txt; exit ${PIPESTATUS[0]}
+
       - name: 打开权限
         run: sudo python3 ci/grant.py "$PWD" 2>&1 | tee shots/grant.txt
 
